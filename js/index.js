@@ -32,11 +32,11 @@ function deleteLast() {
 
 function calculate() {
     try {
-        // Replace × with * for evaluation
-        let expression = currentInput.replace(/×/g, '*');
+        // Replace × with * and ÷ with / for evaluation
+        let expression = currentInput.replace(/×/g, '*').replace(/÷/g, '/');
         
         // Validate expression
-        if (!/^[0-9+\-*/.() ]+$/.test(expression)) {
+        if (!/^[0-9+\-*/%.() ]+$/.test(expression)) {
             throw new Error('Invalid expression');
         }
         
@@ -64,13 +64,15 @@ function calculate() {
 
 // Keyboard support
 document.addEventListener('keydown', function(event) {
-    const key = event.key;
+    let key = event.key;
     
     if (key >= '0' && key <= '9') {
         appendToDisplay(key);
     } else if (key === '.') {
         appendToDisplay('.');
-    } else if (key === '+' || key === '-' || key === '*' || key === '/') {
+    } else if (key === '+' || key === '-' || key === '*' || key === '/' || key === '%') {
+        if (key === '*') key = '×';
+        else if (key === '/') key = '÷'
         appendToDisplay(key);
     } else if (key === 'Enter' || key === '=') {
         calculate();
