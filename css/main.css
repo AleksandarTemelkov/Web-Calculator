@@ -6,7 +6,7 @@
 
 body {
     font-family: 'Arial', sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, hsl(130, 75%, 65%) 0%, hsl(270, 35%, 45%) 100%);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -15,7 +15,7 @@ body {
 }
 
 .calculator {
-    background: #2c3e50;
+    background: hsl(210, 29%, 24%);
     border-radius: 20px;
     padding: 25px;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
@@ -24,7 +24,7 @@ body {
 }
 
 .display {
-    background: #34495e;
+    background: hsl(210, 29%, 29%);
     border-radius: 10px;
     padding: 20px;
     margin-bottom: 20px;
@@ -50,10 +50,10 @@ body {
 }
 
 button {
-    background: #34495e;
+    background: hsl(210, 29%, 29%);
     border: none;
     border-radius: 10px;
-    color: white;
+    color: hsl(0, 0%, 100%);
     font-size: 1.2rem;
     padding: 20px;
     cursor: pointer;
@@ -63,7 +63,7 @@ button {
 }
 
 button:hover {
-    background: #1abc9c;
+    background: hsl(168, 76%, 42%);
     transform: translateY(-2px);
     box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
 }
@@ -74,28 +74,28 @@ button:active {
 }
 
 .operator {
-    background: #e74c3c;
+    background: hsl(6, 78%, 57%);
 }
 
 .operator:hover {
-    background: #c0392b;
+    background: hsl(6, 63%, 46%);
 }
 
 .equals {
-    background: #27ae60;
+    background: hsl(145, 63%, 42%);
     grid-column: span 2;
 }
 
 .equals:hover {
-    background: #219a52;
+    background: hsl(144, 65%, 37%);
 }
 
 .clear {
-    background: #e67e22;
+    background: hsl(28, 80%, 52%);
 }
 
 .clear:hover {
-    background: #d35400;
+    background: hsl(24, 100%, 41%);
 }
 
 .zero {
