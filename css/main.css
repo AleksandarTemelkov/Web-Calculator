@@ -1,3 +1,14 @@
+:root {
+    --color-button: hsl(210, 25%, 35%);
+    --color-button-hover: hsl(210, 20%, 40%);
+    --color-calculator-background: hsl(210, 20%, 25%);
+    --color-display: hsl(210, 30%, 30%);
+    --color-primary: hsl(15, 75%, 60%);
+    --color-primary-hover: hsl(10, 70%, 50%);
+    --color-shadow: hsla(0, 0%, 0%, 0.3);
+    --color-white: hsl(0, 0%, 95%);
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -6,7 +17,7 @@
 
 body {
     font-family: 'Arial', sans-serif;
-    background: hsl(0, 0%, 95%);
+    background: var(--color-white);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -15,27 +26,27 @@ body {
 }
 
 .calculator {
-    background: hsl(210, 29%, 24%);
+    background: var(--color-calculator-background);
     border-radius: 20px;
     padding: 25px;
-    box-shadow: 0 20px 40px hsla(0, 0%, 0%, 0.3);
+    box-shadow: 0 20px 40px var(--color-shadow);
     max-width: 350px;
     width: 100%;
 }
 
 .display {
-    background: hsl(210, 29%, 29%);
+    background: var(--color-display);
     border-radius: 10px;
     padding: 20px;
     margin-bottom: 20px;
     text-align: right;
-    border: 2px solid hsl(168, 76%, 42%);
+    border: 2px solid var(--color-primary);
 }
 
 #display {
     background: transparent;
     border: none;
-    color: white;
+    color: var(--color-white);
     font-size: 2rem;
     width: 100%;
     text-align: right;
@@ -50,7 +61,7 @@ body {
 }
 
 button {
-    background: hsl(210, 29%, 29%);
+    background: var(--color-button);
     border: none;
     border-radius: 10px;
     color: hsl(0, 0%, 100%);
@@ -63,7 +74,7 @@ button {
 }
 
 button:hover {
-    background: hsl(168, 76%, 42%);
+    background: var(--color-button-hover);
     transform: translateY(-2px);
     box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
 }
@@ -74,32 +85,28 @@ button:active {
 }
 
 .operator {
-    background: hsl(6, 78%, 57%);
+    background: var(--color-primary);
 }
 
 .operator:hover {
-    background: hsl(6, 63%, 46%);
+    background: var(--color-primary-hover);
 }
 
 .equals {
-    background: hsl(145, 63%, 42%);
+    background: var(--color-primary);
     grid-column: span 2;
 }
 
 .equals:hover {
-    background: hsl(144, 65%, 37%);
+    background: var(--color-primary-hover);
 }
 
 .clear {
-    background: hsl(28, 80%, 52%);
+    background: var(--color-primary);
 }
 
 .clear:hover {
-    background: hsl(24, 100%, 41%);
-}
-
-.zero {
-    grid-column: span 2;
+    background: var(--color-primary-hover);
 }
 
 @media (max-width: 400px) {
