@@ -26,7 +26,7 @@ function deleteLast() {
         currentInput = currentInput.slice(0, -1);
     } else {
         currentInput = '0';
-    }
+    }   
     updateDisplay();
 }
 
